@@ -35,3 +35,12 @@ docker compose build ui
 docker run --rm --network none --entrypoint python -v "$PWD/ui/tests:/workspace/ui/tests:ro" \
   ghcr.io/pranjallk1995/luna-socia-ui:v1.3.0 -m unittest discover -s tests
 ```
+
+## Code quality
+
+[Luna Sentia's SonarQube](https://github.com/pranjallk1995/Luna_Sentia/wiki/Operations#sonarqube-code-quality)
+analyses this repository as the project `luna-socia`: each night, and through GitHub Actions on every push to `main`
+(`.github/workflows/sonar-scan.yml`, which calls Sentia's shared workflow). Each analysis runs the tests under coverage
+in the app's own images first, so the dashboard shows test coverage beside bugs, vulnerabilities and code smells. Run
+it by hand from the **Actions** tab, or locally with `./Luna_Sentia/luna.sh sonar socia`.
+
