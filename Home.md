@@ -122,6 +122,19 @@ read aloud, and any picture downloaded. The pencil beside your message changes i
 "edited"; she reads the new words from her next reply on. The × beside a fact under
 "Remembered:" takes it out of her memory or bio.
 
+**Rich text**, in your messages and hers:
+
+| Type | Shows | Keys (Ctrl, or ⌘) |
+| --- | --- | --- |
+| `**words**` or `__words__` | **words** | Ctrl+B |
+| `*words*` or `_words_` | *words* | Ctrl+I |
+| `~~words~~` | ~~words~~ | Ctrl+Shift+X |
+| `` `words` ``, or three backticks around a block | `words` | Ctrl+E |
+| `[words](https://example.com)`, or a bare address | a link | |
+
+The **Aa** button has the same formatting, for phones. With words selected, the marks go around
+them, or come off.
+
 **Reply** to any message, hers or yours: the arrow under it, or pull it to the right on a phone.
 It shows above the message box with its words and picture (× or Esc drops it), then above your
 message as a quote. Tap the quote to go back to that message, which lights up, with earlier
