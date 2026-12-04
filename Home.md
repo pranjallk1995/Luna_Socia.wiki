@@ -81,7 +81,12 @@ her quiet chats and imported conversations, into her memory or her bio.
   model, the fact is kept rather than lost.
 - **Where it goes:** a fact about you goes into what she remembers, and one about herself into her
   bio.
-- **What you see:** "Remembered:" under her reply.
+- **Corrections:** when a new fact makes a line no longer true (a new name for the same pet, a move,
+  a new job, a changed date), her chat model is asked, and the fact replaces that line in its place.
+  Facts that can both be true (a second pet, another favourite) are added. Without her chat model
+  nothing is replaced. She can also forget a line you ask her to, found by its words or by meaning.
+  Only her memory of you is corrected; her bio only grows.
+- **What you see:** "Remembered:" under her reply, or what she replaced or forgot.
 - **What's stored:** only that one line. Your chat text never is.
 - **What it skips:** the neurons speak only when fairly sure. Something she misses, you can remind
   her of, and her `remember` tool still saves what you ask her to remember.
